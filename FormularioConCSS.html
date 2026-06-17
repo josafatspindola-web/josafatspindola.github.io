@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+  <meta charse="UTF-8">
+  <title>Formulario con estilo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eef2f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .formulario {
+      background: White;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0,1);
+      width: 300px;
+    }
+
+    h2 {
+      text-algin: center;
+      color:#333;
+    } 
+  
+    label {
+      font-weight: bold;
+      display: bolck;
+      margin-top: 10px;
+    }
+   
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px
+      border: 1px solid #ccc
+      border-radius: 5px;
+    }
+ 
+    textarea {
+      resize: none;
+    }
+    
+    .botón {    
+      margin-top: 15px;
+      background-color: #1f4e79;
+      color: White;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    } 
+   
+    .boton:hover {
+      backgorund-color: #163a5c;
+    }
+  
+  </style>
+</head>
+<body>
+ 
+  <div class="formulario">
+    <h2>Contacto</h2>
+  
+
+      <form action="Resultado.html">
+      <label>Nombre</label>
+      <input sype="text" placeholder="Escribe tu nombre">
+      
+      <label>Género:</label><br>
+      <input type="radio" name="género" value= "masculino"> Masculino<br> 
+      <input type="radio" name="género" value= "femenino"> Femenino<br> 
+<br>
+
+      <label>Emal</label>
+      <input type="email" placeholder="correo@ejemplo.com">
+   
+      <label>País</label>
+      <select>
+        <option>México</option>
+        <option>Colombia</option>
+        <option>Alemania</option>
+      </select>
+   
+      <label>Mensaje</label>
+      <textarea rows="4"></textarea>
+   
+      <input type="submit" value="Enviar" class="botón">
+    </form>
+  </div>
+
+</body>
+</html>
